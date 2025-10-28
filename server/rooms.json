@@ -1,0 +1,3502 @@
+{
+  "room_1nuy7d": {
+    "players": {},
+    "decisions": {},
+    "results": null
+  },
+  "room_rnc1jf": {
+    "players": {
+      "hjiJIHPrbkSGpFlfAAAD": "Trung"
+    },
+    "decisions": {
+      "hjiJIHPrbkSGpFlfAAAD": {
+        "investment": "low",
+        "competition": "none",
+        "transparency": "medium"
+      }
+    },
+    "results": {
+      "avgScore": 0,
+      "ending": "Kết quả tiêu cực: Độc quyền ảnh hưởng kém hiệu quả."
+    }
+  },
+  "room_5ee1pq": {
+    "players": {
+      "rb1l0i6ZcX-KnhVwAAAD": {
+        "name": "trung",
+        "score": 40
+      }
+    },
+    "currentRound": 2,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 130,
+      "satisfaction": 112,
+      "efficiency": 136,
+      "monopoly": 50
+    },
+    "events": [
+      null,
+      {
+        "id": 5,
+        "name": "Đầu tư công nghệ mới",
+        "description": "Nhà nước hỗ trợ đầu tư R&D",
+        "impact": {
+          "efficiency": 20,
+          "finance": 10
+        }
+      },
+      {
+        "id": 1,
+        "name": "Khủng hoảng năng lượng",
+        "description": "Giá điện tăng đột biến, áp lực đầu tư hạ tầng",
+        "impact": {
+          "finance": -10,
+          "satisfaction": -5
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "player": "trung",
+        "message": "Ê",
+        "timestamp": 1761583027966
+      },
+      {
+        "player": "trung",
+        "message": "Vote t nè",
+        "timestamp": 1761583031880
+      },
+      {
+        "player": "trung",
+        "message": "đừng",
+        "timestamp": 1761583040591
+      },
+      {
+        "player": "trung",
+        "message": "chọn cái kia đi",
+        "timestamp": 1761583045044
+      }
+    ],
+    "status": "playing"
+  },
+  "room_eb54cp": {
+    "players": {
+      "dr0F7LUQAevrLhhNAAAF": {
+        "name": "Trung",
+        "score": 100
+      },
+      "HB-9QJiArZvgE7huAAAH": {
+        "name": "Cao Thái",
+        "score": 100
+      }
+    },
+    "currentRound": 2,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 130,
+      "satisfaction": 130,
+      "efficiency": 140,
+      "monopoly": 50
+    },
+    "events": [
+      null,
+      {
+        "id": 4,
+        "name": "Khủng hoảng tài chính",
+        "description": "Suy thoái kinh tế, ngân sách nhà nước cắt giảm",
+        "impact": {
+          "finance": -20,
+          "investment": -10
+        }
+      },
+      {
+        "id": 2,
+        "name": "Chính sách cổ phần hóa",
+        "description": "Nhà nước yêu cầu cổ phần hóa 30%",
+        "impact": {
+          "finance": 15,
+          "efficiency": 10
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "Trung đã tham gia phòng",
+        "timestamp": 1761583314215
+      },
+      {
+        "type": "system",
+        "message": "Cao Thái đã tham gia phòng",
+        "timestamp": 1761583335686
+      },
+      {
+        "type": "system",
+        "message": "🎮 Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761583337865
+      },
+      {
+        "type": "vote",
+        "question": "Chọn chính sách ưu tiên cho vòng tới?",
+        "options": [
+          "Tăng đầu tư công nghệ",
+          "Cải thiện minh bạch",
+          "Mở rộng cạnh tranh",
+          "Tăng ngân sách xã hội"
+        ],
+        "message": "📊 Bỏ phiếu: Chọn chính sách ưu tiên cho vòng tới?",
+        "timestamp": 1761583372485
+      },
+      {
+        "type": "system",
+        "message": "✅ Cao Thái đã vote cho: Mở rộng cạnh tranh",
+        "timestamp": 1761583381135
+      },
+      {
+        "type": "system",
+        "message": "✅ Trung đã vote cho: Mở rộng cạnh tranh",
+        "timestamp": 1761583386487
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Mở rộng cạnh tranh\" thắng với 2 phiếu!",
+        "timestamp": 1761583386487
+      },
+      {
+        "type": "vote",
+        "question": "Chọn chính sách ưu tiên cho vòng tới?",
+        "options": [
+          "Tăng đầu tư công nghệ",
+          "Cải thiện minh bạch",
+          "Mở rộng cạnh tranh",
+          "Tăng ngân sách xã hội"
+        ],
+        "message": "📊 Bỏ phiếu: Chọn chính sách ưu tiên cho vòng tới?",
+        "timestamp": 1761583392260
+      },
+      {
+        "type": "system",
+        "message": "🔄 Vòng 2 bắt đầu! Điểm vòng trước: 100",
+        "timestamp": 1761583425030
+      }
+    ],
+    "status": "playing",
+    "voting": {
+      "question": "Chọn chính sách ưu tiên cho vòng tới?",
+      "options": [
+        "Tăng đầu tư công nghệ",
+        "Cải thiện minh bạch",
+        "Mở rộng cạnh tranh",
+        "Tăng ngân sách xã hội"
+      ],
+      "votes": {},
+      "initiator": "dr0F7LUQAevrLhhNAAAF"
+    }
+  },
+  "room_x00lre": {
+    "players": {
+      "zFvCj2EcJzeqf7PuAAAK": {
+        "name": "Trung",
+        "score": 0
+      },
+      "0rMMfqDsVi0dV-iPAAAL": {
+        "name": "Thái",
+        "score": 0
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {
+      "hwR6W_taa6urRoH0AAAe": {
+        "investment": "high",
+        "competition": "controlled",
+        "transparency": "medium"
+      }
+    },
+    "metrics": {
+      "finance": 85,
+      "satisfaction": 155,
+      "efficiency": 140,
+      "monopoly": 10
+    },
+    "events": [
+      null,
+      {
+        "id": 5,
+        "name": "Đầu tư công nghệ mới",
+        "description": "Nhà nước hỗ trợ đầu tư R&D",
+        "impact": {
+          "efficiency": 20,
+          "finance": 10
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "Trung đã tham gia phòng",
+        "timestamp": 1761584058321
+      },
+      {
+        "type": "system",
+        "message": "Thái đã tham gia phòng",
+        "timestamp": 1761584066996
+      },
+      {
+        "type": "system",
+        "message": "🎮 Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761584070152
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584088037
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584088037
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584088037
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584088038
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Đồng ý - Mở cửa cạnh tranh hoàn toàn\" thắng với 0/2 phiếu (0 người đã vote)",
+        "timestamp": 1761584148049
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính -10, Hài lòng +20, Hiệu quả +15, Độc quyền -20",
+        "timestamp": 1761584148050
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584384981
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584384982
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584384982
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584384982
+      },
+      {
+        "type": "system",
+        "message": "📢 EVN phát hành nghị quyết mới: \"Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng\"",
+        "timestamp": 1761584401994
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Hộ gia đình, Doanh nghiệp, Cơ quan quản lý, Nhà đầu tư",
+        "timestamp": 1761584401995
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+        "timestamp": 1761584401995
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584401995
+      },
+      {
+        "type": "system",
+        "message": "📢 PVN phát hành nghị quyết mới: \"Nghị quyết cổ phần hóa 30% PVN\"",
+        "timestamp": 1761584409078
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Nhà nước, Nhà đầu tư tư nhân, Công đoàn, Ban lãnh đạo PVN",
+        "timestamp": 1761584409078
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+        "timestamp": 1761584409078
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584409078
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584409502
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584409502
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584409502
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584409502
+      },
+      {
+        "type": "system",
+        "message": "📢 PVN phát hành nghị quyết mới: \"Nghị quyết cổ phần hóa 30% PVN\"",
+        "timestamp": 1761584409717
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Nhà nước, Nhà đầu tư tư nhân, Công đoàn, Ban lãnh đạo PVN",
+        "timestamp": 1761584409717
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+        "timestamp": 1761584409717
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584409717
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584410086
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584410087
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584410087
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584410087
+      },
+      {
+        "type": "system",
+        "message": "📢 EVN phát hành nghị quyết mới: \"Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng\"",
+        "timestamp": 1761584410743
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Hộ gia đình, Doanh nghiệp, Cơ quan quản lý, Nhà đầu tư",
+        "timestamp": 1761584410744
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+        "timestamp": 1761584410744
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584410744
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584411238
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584411238
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584411238
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584411239
+      },
+      {
+        "type": "system",
+        "message": "📢 EVN phát hành nghị quyết mới: \"Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng\"",
+        "timestamp": 1761584411719
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Hộ gia đình, Doanh nghiệp, Cơ quan quản lý, Nhà đầu tư",
+        "timestamp": 1761584411719
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+        "timestamp": 1761584411719
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584411719
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [2] Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+        "timestamp": 1761584448901
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [3] Không đồng ý - Giữ độc quyền EVN",
+        "timestamp": 1761584455024
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ\" thắng với 1/2 phiếu (2 người đã vote)",
+        "timestamp": 1761584455024
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính +5, Hài lòng +10, Hiệu quả +5, Độc quyền -5",
+        "timestamp": 1761584455024
+      },
+      {
+        "type": "chat",
+        "player": "Unknown",
+        "message": "3",
+        "timestamp": 1761584465867
+      },
+      {
+        "type": "chat",
+        "player": "Unknown",
+        "message": "3",
+        "timestamp": 1761584470082
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584472736
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584472736
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584472736
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584472736
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [3] Không đồng ý - VNPT, Viettel độc quyền",
+        "timestamp": 1761584474274
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [3] Không đồng ý - VNPT, Viettel độc quyền",
+        "timestamp": 1761584480644
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Không đồng ý - VNPT, Viettel độc quyền\" thắng với 2/2 phiếu (2 người đã vote)",
+        "timestamp": 1761584480645
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính +5, Hài lòng -10, Hiệu quả -5, Độc quyền +15",
+        "timestamp": 1761584480645
+      },
+      {
+        "type": "system",
+        "message": "📢 VNPT phát hành nghị quyết mới: \"Nghị quyết mở cửa thị trường viễn thông 5G\"",
+        "timestamp": 1761584624764
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: VNPT, Viettel, MobiFone, Nhà mạng tư nhân, Người dùng",
+        "timestamp": 1761584624764
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+        "timestamp": 1761584624765
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường viễn thông 5G",
+          "description": "VNPT đề xuất cho phép các nhà mạng tư nhân cùng đầu tư hạ tầng 5G thay vì VNPT độc quyền. Điều này sẽ tăng cạnh tranh nhưng giảm thị phần VNPT.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Cạnh tranh có kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - VNPT, Viettel độc quyền",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584624765
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [1] Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+        "timestamp": 1761584664561
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [1] Đồng ý - Mở cửa cạnh tranh hoàn toàn",
+        "timestamp": 1761584674249
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Đồng ý - Mở cửa cạnh tranh hoàn toàn\" thắng với 2/2 phiếu (2 người đã vote)",
+        "timestamp": 1761584674250
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính -10, Hài lòng +20, Hiệu quả +15, Độc quyền -20",
+        "timestamp": 1761584674250
+      },
+      {
+        "type": "system",
+        "message": "📢 EVN phát hành nghị quyết mới: \"Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng\"",
+        "timestamp": 1761584943160
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Hộ gia đình, Doanh nghiệp, Cơ quan quản lý, Nhà đầu tư",
+        "timestamp": 1761584943161
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+        "timestamp": 1761584943161
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761584943161
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [1] Đồng ý hoàn toàn - Khuyến khích phát triển",
+        "timestamp": 1761584953692
+      },
+      {
+        "type": "chat",
+        "player": "Unknown",
+        "message": "23",
+        "timestamp": 1761584961296
+      },
+      {
+        "type": "system",
+        "message": "✅ Unknown đã vote: [2] Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+        "timestamp": 1761584963266
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Đồng ý hoàn toàn - Khuyến khích phát triển\" thắng với 1/2 phiếu (2 người đã vote)",
+        "timestamp": 1761584963266
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính -5, Hài lòng +15, Hiệu quả +10, Độc quyền -10",
+        "timestamp": 1761584963266
+      }
+    ],
+    "status": "playing",
+    "voting": null
+  },
+  "room_8l0am0": {
+    "players": {},
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 115,
+      "satisfaction": 105,
+      "efficiency": 115,
+      "monopoly": 40
+    },
+    "events": [
+      null,
+      {
+        "id": 3,
+        "name": "Cạnh tranh từ tư nhân",
+        "description": "Doanh nghiệp tư nhân cung cấp dịch vụ rẻ hơn",
+        "impact": {
+          "satisfaction": 10,
+          "monopoly": -15
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761585040069
+      },
+      {
+        "type": "system",
+        "message": "thái đã tham gia phòng",
+        "timestamp": 1761585042867
+      },
+      {
+        "type": "system",
+        "message": "📢 PVN phát hành nghị quyết mới: \"Nghị quyết cổ phần hóa 30% PVN\"",
+        "timestamp": 1761585058259
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Nhà nước, Nhà đầu tư tư nhân, Công đoàn, Ban lãnh đạo PVN",
+        "timestamp": 1761585058259
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+        "timestamp": 1761585058259
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761585058260
+      },
+      {
+        "type": "system",
+        "message": "🎮 Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761585063975
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Đồng ý - Cổ phần hóa ngay\" thắng với 0/2 phiếu (0 người đã vote)",
+        "timestamp": 1761585118269
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính +15, Hài lòng +5, Hiệu quả +15, Độc quyền -10",
+        "timestamp": 1761585118270
+      },
+      {
+        "type": "system",
+        "message": "trung đã rời phòng",
+        "timestamp": 1761585287986
+      },
+      {
+        "type": "system",
+        "message": "thái đã rời phòng",
+        "timestamp": 1761585405826
+      }
+    ],
+    "status": "playing",
+    "voting": null
+  },
+  "room_0m73mx": {
+    "players": {
+      "AiWqBOUwdJsuR8EpAAA7": {
+        "name": "trung",
+        "score": 70
+      },
+      "tNcvljLmsfYcbwMEAAA9": {
+        "name": "thái",
+        "score": 0
+      }
+    },
+    "currentRound": 2,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 107.5,
+      "satisfaction": 82.5,
+      "efficiency": 89,
+      "monopoly": 95
+    },
+    "events": [
+      null,
+      {
+        "id": 4,
+        "name": "Khủng hoảng tài chính",
+        "description": "Suy thoái kinh tế, ngân sách nhà nước cắt giảm",
+        "impact": {
+          "finance": -20,
+          "investment": -10
+        }
+      },
+      {
+        "id": 2,
+        "name": "Chính sách cổ phần hóa",
+        "description": "Nhà nước yêu cầu cổ phần hóa 30%",
+        "impact": {
+          "finance": 15,
+          "efficiency": 10
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761585298903
+      },
+      {
+        "type": "system",
+        "message": "thái đã tham gia phòng",
+        "timestamp": 1761585410046
+      },
+      {
+        "type": "system",
+        "message": "🎮 Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761585420279
+      },
+      {
+        "type": "system",
+        "message": "📝 trung đã gửi quyết định quản lý",
+        "timestamp": 1761585445982
+      },
+      {
+        "type": "system",
+        "message": "📢 PVN phát hành nghị quyết mới: \"Nghị quyết cổ phần hóa 30% PVN\"",
+        "timestamp": 1761585452936
+      },
+      {
+        "type": "system",
+        "message": "👥 Các bên liên quan: Nhà nước, Nhà đầu tư tư nhân, Công đoàn, Ban lãnh đạo PVN",
+        "timestamp": 1761585452936
+      },
+      {
+        "type": "policy",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "📋 Nội dung: Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+        "timestamp": 1761585452936
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "PVN",
+          "title": "Nghị quyết cổ phần hóa 30% PVN",
+          "description": "Nhà nước đề xuất cổ phần hóa 30% Tập đoàn Dầu khí Việt Nam (PVN) để tăng hiệu quả quản trị và huy động vốn đầu tư. Nhà nước vẫn giữ 70% cổ phần chi phối.",
+          "stakeholders": [
+            "Nhà nước",
+            "Nhà đầu tư tư nhân",
+            "Công đoàn",
+            "Ban lãnh đạo PVN"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý - Cổ phần hóa ngay",
+              "impact": {
+                "finance": 15,
+                "satisfaction": 5,
+                "efficiency": 15,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý từng bước - Cổ phần hóa 15% trước",
+              "impact": {
+                "finance": 8,
+                "satisfaction": 3,
+                "efficiency": 8,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ 100% nhà nước",
+              "impact": {
+                "finance": -5,
+                "satisfaction": -8,
+                "efficiency": -10,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Đề xuất tăng lên 49% cổ phần hóa",
+              "impact": {
+                "finance": 20,
+                "satisfaction": 10,
+                "efficiency": 20,
+                "monopoly": -20
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761585452936
+      },
+      {
+        "type": "system",
+        "message": "✅ trung đã vote: [3] Không đồng ý - Giữ 100% nhà nước",
+        "timestamp": 1761585482892
+      },
+      {
+        "type": "system",
+        "message": "✅ thái đã vote: [3] Không đồng ý - Giữ 100% nhà nước",
+        "timestamp": 1761585487029
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Không đồng ý - Giữ 100% nhà nước\" thắng với 2/2 phiếu (2 người đã vote)",
+        "timestamp": 1761585487030
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính -5, Hài lòng -8, Hiệu quả -10, Độc quyền +15",
+        "timestamp": 1761585487030
+      },
+      {
+        "type": "system",
+        "message": "📝 thái đã gửi quyết định quản lý",
+        "timestamp": 1761585493760
+      },
+      {
+        "type": "system",
+        "message": "📊 Kết quả quyết định: Đầu tư low, Cạnh tranh none, Minh bạch medium",
+        "timestamp": 1761585493761
+      },
+      {
+        "type": "system",
+        "message": "⚠️ Phát hiện mâu thuẫn trong quyết định! Nghị quyết sẽ được tạo tự động sau 3 giây.",
+        "timestamp": 1761585493761
+      },
+      {
+        "type": "system",
+        "message": "🔄 Vòng 2 bắt đầu! Điểm vòng trước: 35",
+        "timestamp": 1761585493761
+      },
+      {
+        "type": "system",
+        "message": "🤖 Hệ thống tự động tạo nghị quyết: \"Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng\"",
+        "timestamp": 1761585496772
+      },
+      {
+        "type": "vote",
+        "policy": {
+          "corporation": "EVN",
+          "title": "Nghị quyết lắp đặt điện mặt trời tự sản xuất - tự tiêu dùng",
+          "description": "EVN đề xuất cho phép hộ gia đình và doanh nghiệp lắp điện mặt trời mái nhà công suất dưới 100 kW không cần đăng ký, chỉ thông báo với cơ quan quản lý điện địa phương. Dư thừa có thể bán cho EVN tối đa 20% công suất lắp đặt.",
+          "stakeholders": [
+            "Hộ gia đình",
+            "Doanh nghiệp",
+            "Cơ quan quản lý",
+            "Nhà đầu tư"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Đồng ý hoàn toàn - Khuyến khích phát triển",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 15,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 2,
+              "text": "Đồng ý có điều kiện - Yêu cầu giám sát chặt chẽ",
+              "impact": {
+                "finance": 5,
+                "satisfaction": 10,
+                "efficiency": 5,
+                "monopoly": -5
+              }
+            },
+            {
+              "id": 3,
+              "text": "Không đồng ý - Giữ độc quyền EVN",
+              "impact": {
+                "finance": 10,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Trì hoãn - Cần nghiên cứu thêm",
+              "impact": {
+                "finance": 0,
+                "satisfaction": -5,
+                "efficiency": 0,
+                "monopoly": 5
+              }
+            }
+          ]
+        },
+        "message": "🗳️ Bỏ phiếu về nghị quyết:",
+        "timestamp": 1761585496773
+      },
+      {
+        "type": "system",
+        "message": "✅ thái đã vote: [3] Không đồng ý - Giữ độc quyền EVN",
+        "timestamp": 1761585540562
+      },
+      {
+        "type": "system",
+        "message": "✅ trung đã vote: [3] Không đồng ý - Giữ độc quyền EVN",
+        "timestamp": 1761585545500
+      },
+      {
+        "type": "system",
+        "message": "🏆 Kết quả vote: \"Không đồng ý - Giữ độc quyền EVN\" thắng với 2/2 phiếu (2 người đã vote)",
+        "timestamp": 1761585545501
+      },
+      {
+        "type": "system",
+        "message": "📊 Tác động: Tài chính +10, Hài lòng -10, Hiệu quả -5, Độc quyền +15",
+        "timestamp": 1761585545501
+      }
+    ],
+    "status": "playing",
+    "voting": null
+  },
+  "room_kv69zl": {
+    "players": {
+      "gWZ5TBRLEv2WC78yAAAe": {
+        "name": "trung",
+        "score": 0,
+        "role": "ceo",
+        "isHost": true
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761586270460
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761586279804
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761586280964
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761586282444
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 💼 Nhà đầu tư",
+        "timestamp": 1761586283572
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761586286294
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "gWZ5TBRLEv2WC78yAAAe",
+    "availableRoles": [
+      "government",
+      "citizen",
+      "investor"
+    ]
+  },
+  "room_v8pgvt": {
+    "players": {},
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761586421488
+      },
+      {
+        "type": "system",
+        "message": "Chế độ vai trò: Ngẫu nhiên",
+        "timestamp": 1761586427336
+      },
+      {
+        "type": "system",
+        "message": "Chế độ vai trò: Cân bằng",
+        "timestamp": 1761586429859
+      },
+      {
+        "type": "system",
+        "message": "Chế độ vai trò: Tự do",
+        "timestamp": 1761586431375
+      },
+      {
+        "type": "system",
+        "message": "thái đã tham gia phòng",
+        "timestamp": 1761586444758
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761586455457
+      },
+      {
+        "type": "system",
+        "message": "thái đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761586465732
+      },
+      {
+        "type": "system",
+        "message": "dat đã tham gia phòng",
+        "timestamp": 1761586483331
+      },
+      {
+        "type": "system",
+        "message": "dat đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761586486684
+      },
+      {
+        "type": "system",
+        "message": "ngh đã tham gia phòng",
+        "timestamp": 1761586497096
+      },
+      {
+        "type": "system",
+        "message": "ngh đã chọn vai trò 💼 Nhà đầu tư",
+        "timestamp": 1761586498508
+      },
+      {
+        "type": "chat",
+        "player": "trung",
+        "message": "bắt đầu",
+        "timestamp": 1761586511578
+      },
+      {
+        "type": "system",
+        "message": "trung đã rời phòng",
+        "timestamp": 1761586591755
+      },
+      {
+        "type": "system",
+        "message": "dat đã rời phòng",
+        "timestamp": 1761586602835
+      },
+      {
+        "type": "system",
+        "message": "thái đã rời phòng",
+        "timestamp": 1761586607606
+      },
+      {
+        "type": "system",
+        "message": "ngh đã rời phòng",
+        "timestamp": 1761586612638
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "1ox4bMGzuy7XRJO8AAAT",
+    "availableRoles": []
+  },
+  "room_dl06l1": {
+    "players": {
+      "8Ks6n29O5zmZeAA0AAAb": {
+        "name": "vc",
+        "score": 0,
+        "role": "investor",
+        "isHost": false
+      },
+      "vuBEGvvjDjHwkvgaAAAd": {
+        "name": "mhcc",
+        "score": 0,
+        "role": "government",
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761586595005
+      },
+      {
+        "type": "system",
+        "message": "vc đã tham gia phòng",
+        "timestamp": 1761586605517
+      },
+      {
+        "type": "system",
+        "message": "mhcc đã tham gia phòng",
+        "timestamp": 1761586610807
+      },
+      {
+        "type": "system",
+        "message": "haha đã tham gia phòng",
+        "timestamp": 1761586615044
+      },
+      {
+        "type": "system",
+        "message": "haha đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761586617006
+      },
+      {
+        "type": "system",
+        "message": "vc đã chọn vai trò 💼 Nhà đầu tư",
+        "timestamp": 1761586618378
+      },
+      {
+        "type": "system",
+        "message": "mhcc đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761586619296
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761586620765
+      },
+      {
+        "type": "system",
+        "message": "mã ca đã tham gia phòng",
+        "timestamp": 1761586914407
+      },
+      {
+        "type": "system",
+        "message": "trung đã rời phòng",
+        "timestamp": 1761586937703
+      },
+      {
+        "type": "system",
+        "message": "haha đã rời phòng",
+        "timestamp": 1761586952575
+      },
+      {
+        "type": "system",
+        "message": "mã ca đã rời phòng",
+        "timestamp": 1761586993536
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "Lr3LI-HRrNgZLRtOAAAZ",
+    "availableRoles": []
+  },
+  "room_xbr5s2": {
+    "players": {
+      "Po1h5YE_7SzZFoWmAAAl": {
+        "name": "thai",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761586940898
+      },
+      {
+        "type": "system",
+        "message": "thai đã tham gia phòng",
+        "timestamp": 1761586957221
+      },
+      {
+        "type": "system",
+        "message": "trung đã rời phòng",
+        "timestamp": 1761586961078
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "RWpcUALNjgjNOYjOAAAj",
+    "availableRoles": [
+      "ceo",
+      "government",
+      "investor",
+      "citizen"
+    ]
+  },
+  "room_h0g8mm": {
+    "players": {},
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761586966827
+      },
+      {
+        "type": "system",
+        "message": "gdsa đã tham gia phòng",
+        "timestamp": 1761586999791
+      },
+      {
+        "type": "system",
+        "message": "trung đã rời phòng",
+        "timestamp": 1761587464499
+      },
+      {
+        "type": "system",
+        "message": "gdsa đã rời phòng",
+        "timestamp": 1761587472599
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "hlfyeCsycV154hSxAAAn",
+    "availableRoles": [
+      "ceo",
+      "government",
+      "investor",
+      "citizen"
+    ]
+  },
+  "room_w2zvz9": {
+    "players": {},
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "dsads đã tham gia phòng",
+        "timestamp": 1761587065382
+      },
+      {
+        "type": "system",
+        "message": "sdadsay đã tham gia phòng",
+        "timestamp": 1761587076585
+      },
+      {
+        "type": "system",
+        "message": "dsads đã rời phòng",
+        "timestamp": 1761587464503
+      },
+      {
+        "type": "system",
+        "message": "sdadsay đã rời phòng",
+        "timestamp": 1761587472602
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "hlfyeCsycV154hSxAAAn",
+    "availableRoles": [
+      "ceo",
+      "government",
+      "investor",
+      "citizen"
+    ]
+  },
+  "room_06eup2": {
+    "players": {
+      "zMbATc9l4ijTN3vZAAAr": {
+        "name": "trung",
+        "score": 0,
+        "role": "citizen",
+        "isHost": true
+      },
+      "MWlQKJ0h1GKuXcsVAAAv": {
+        "name": "rdsa",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761587468328
+      },
+      {
+        "type": "system",
+        "message": "tyrsd đã tham gia phòng",
+        "timestamp": 1761587475263
+      },
+      {
+        "type": "system",
+        "message": "tyrsd đã rời phòng",
+        "timestamp": 1761587482854
+      },
+      {
+        "type": "system",
+        "message": "rdsa đã tham gia phòng",
+        "timestamp": 1761587485097
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761587489418
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "zMbATc9l4ijTN3vZAAAr",
+    "availableRoles": [
+      "ceo",
+      "government",
+      "investor"
+    ]
+  },
+  "room_baea64": {
+    "players": {
+      "SVBGI0VXd3m_gwrQAAAL": {
+        "name": "trung",
+        "score": 0,
+        "role": "ceo",
+        "isHost": true
+      },
+      "IWPw9jpOo4OViExmAAAN": {
+        "name": "thái",
+        "score": 0,
+        "role": "government",
+        "isHost": false
+      },
+      "TCaaEvCADh01QShmAAAP": {
+        "name": "sd",
+        "score": 0,
+        "role": "citizen",
+        "isHost": false
+      },
+      "lu22JNEcMu4Iqs6tAAAR": {
+        "name": "jhj",
+        "score": 0,
+        "role": "investor",
+        "isHost": false
+      },
+      "dePoWxjozshORoENAAAT": {
+        "name": "i7u",
+        "score": 0,
+        "role": "citizen",
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 90,
+      "satisfaction": 120,
+      "efficiency": 115,
+      "monopoly": 30
+    },
+    "events": [
+      null,
+      {
+        "id": 3,
+        "name": "Cạnh tranh từ tư nhân",
+        "description": "DN tư nhân cung cấp dịch vụ tốt hơn, rẻ hơn",
+        "impact": {
+          "satisfaction": 10,
+          "monopoly": -15
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761587556010
+      },
+      {
+        "type": "system",
+        "message": "thái đã tham gia phòng",
+        "timestamp": 1761587563276
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761587567883
+      },
+      {
+        "type": "system",
+        "message": "thái đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761587570274
+      },
+      {
+        "type": "system",
+        "message": "sd đã tham gia phòng",
+        "timestamp": 1761587579156
+      },
+      {
+        "type": "system",
+        "message": "jhj đã tham gia phòng",
+        "timestamp": 1761587581919
+      },
+      {
+        "type": "system",
+        "message": "jhj đã chọn vai trò 💼 Nhà đầu tư",
+        "timestamp": 1761587583036
+      },
+      {
+        "type": "system",
+        "message": "sd đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761587585124
+      },
+      {
+        "type": "system",
+        "message": "i7u đã tham gia phòng",
+        "timestamp": 1761587597283
+      },
+      {
+        "type": "system",
+        "message": "i7u đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761587597994
+      },
+      {
+        "type": "system",
+        "message": "Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "role",
+        "icon": "👔",
+        "message": "trung - CEO Tập đoàn",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "role",
+        "icon": "🏛️",
+        "message": "thái - Đại diện Nhà nước",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "role",
+        "icon": "👥",
+        "message": "sd - Đại diện người dân",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "role",
+        "icon": "💼",
+        "message": "jhj - Nhà đầu tư",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "role",
+        "icon": "👥",
+        "message": "i7u - Đại diện người dân",
+        "timestamp": 1761587602847
+      },
+      {
+        "type": "chat",
+        "player": "trung",
+        "message": "chào",
+        "timestamp": 1761587746415
+      },
+      {
+        "type": "chat",
+        "player": "trung",
+        "message": "ê",
+        "timestamp": 1761587748776
+      },
+      {
+        "type": "chat",
+        "player": "trung",
+        "message": "vote t nè",
+        "timestamp": 1761587750598
+      },
+      {
+        "type": "vote-announce",
+        "corporation": "VNPT",
+        "message": "VNPT phát hành: Nghị quyết mở cửa thị trường 5G",
+        "timestamp": 1761587837537
+      },
+      {
+        "type": "vote-detail",
+        "policy": {
+          "corporation": "VNPT",
+          "title": "Nghị quyết mở cửa thị trường 5G",
+          "description": "Cho phép nhà mạng tư nhân đầu tư hạ tầng 5G, tăng cạnh tranh thay vì VNPT độc quyền.",
+          "stakeholders": [
+            "VNPT",
+            "Viettel",
+            "MobiFone",
+            "Nhà mạng tư nhân",
+            "Người dùng"
+          ],
+          "options": [
+            {
+              "id": 1,
+              "text": "Mở cửa hoàn toàn",
+              "impact": {
+                "finance": -10,
+                "satisfaction": 20,
+                "efficiency": 15,
+                "monopoly": -20
+              }
+            },
+            {
+              "id": 2,
+              "text": "Kiểm soát - Giới hạn 3 nhà mạng",
+              "impact": {
+                "finance": -5,
+                "satisfaction": 12,
+                "efficiency": 10,
+                "monopoly": -10
+              }
+            },
+            {
+              "id": 3,
+              "text": "Độc quyền VNPT, Viettel",
+              "impact": {
+                "finance": 5,
+                "satisfaction": -10,
+                "efficiency": -5,
+                "monopoly": 15
+              }
+            },
+            {
+              "id": 4,
+              "text": "Liên doanh nhà nước - tư nhân",
+              "impact": {
+                "finance": 10,
+                "satisfaction": 15,
+                "efficiency": 12,
+                "monopoly": 0
+              }
+            }
+          ]
+        },
+        "timestamp": 1761587837537
+      },
+      {
+        "type": "vote-result",
+        "winner": "Mở cửa hoàn toàn",
+        "votes": "0/5",
+        "timestamp": 1761587897546
+      },
+      {
+        "type": "chat",
+        "player": "trung",
+        "message": "1",
+        "timestamp": 1761587918999
+      }
+    ],
+    "status": "playing",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "SVBGI0VXd3m_gwrQAAAL",
+    "availableRoles": []
+  },
+  "room_38jov8": {
+    "players": {
+      "QxmcHZQ4ldGRBdvYAAAR": {
+        "name": "trung",
+        "score": 0,
+        "role": "government",
+        "isHost": true
+      },
+      "CoyhuW0iM5Qg5JdtAAAT": {
+        "name": "cc",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      },
+      "zDBygw7xIzVeo3Y2AAAV": {
+        "name": "vv",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      },
+      "xCgnuPvRv5RtaLzBAAAX": {
+        "name": "nn",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      },
+      "QVUZSsf-xoYCvJ3HAAAZ": {
+        "name": "44",
+        "score": 0,
+        "role": null,
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761588491139
+      },
+      {
+        "type": "system",
+        "message": "cc đã tham gia phòng",
+        "timestamp": 1761588497468
+      },
+      {
+        "type": "system",
+        "message": "vv đã tham gia phòng",
+        "timestamp": 1761588499515
+      },
+      {
+        "type": "system",
+        "message": "nn đã tham gia phòng",
+        "timestamp": 1761588502335
+      },
+      {
+        "type": "system",
+        "message": "44 đã tham gia phòng",
+        "timestamp": 1761588504461
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761588509087
+      }
+    ],
+    "status": "waiting",
+    "voting": null,
+    "settings": {
+      "roleMode": "random",
+      "maxPlayers": 4
+    },
+    "host": "QxmcHZQ4ldGRBdvYAAAR",
+    "availableRoles": [
+      "ceo",
+      "investor"
+    ]
+  },
+  "room_jbc51u": {
+    "players": {
+      "ipR75RhqirjpJlZgAAAL": {
+        "name": "trung",
+        "score": 0,
+        "role": "government",
+        "isHost": true
+      },
+      "-DKhjz-yEX4fLOmUAAAN": {
+        "name": "tja",
+        "score": 0,
+        "role": "ceo",
+        "isHost": false
+      },
+      "wQ9ckU-3pFYnD8BoAAAP": {
+        "name": "dfsa",
+        "score": 0,
+        "role": "investor",
+        "isHost": false
+      },
+      "IVE2P5gvIp21c39hAAAR": {
+        "name": "hsad",
+        "score": 0,
+        "role": "citizen",
+        "isHost": false
+      },
+      "6d835zh0oIRTQSawAAAT": {
+        "name": "hsadsad",
+        "score": 0,
+        "role": "citizen",
+        "isHost": false
+      }
+    },
+    "currentRound": 1,
+    "maxRounds": 3,
+    "decisions": {},
+    "metrics": {
+      "finance": 100,
+      "satisfaction": 100,
+      "efficiency": 100,
+      "monopoly": 50
+    },
+    "events": [
+      null,
+      {
+        "id": 3,
+        "name": "Cạnh tranh từ tư nhân",
+        "description": "DN tư nhân cung cấp dịch vụ tốt hơn, rẻ hơn",
+        "impact": {
+          "satisfaction": 10,
+          "monopoly": -15
+        }
+      }
+    ],
+    "results": null,
+    "chatHistory": [
+      {
+        "type": "system",
+        "message": "trung đã tham gia phòng",
+        "timestamp": 1761588589227
+      },
+      {
+        "type": "system",
+        "message": "tja đã tham gia phòng",
+        "timestamp": 1761588594579
+      },
+      {
+        "type": "system",
+        "message": "dfsa đã tham gia phòng",
+        "timestamp": 1761588597305
+      },
+      {
+        "type": "system",
+        "message": "hsad đã tham gia phòng",
+        "timestamp": 1761588599554
+      },
+      {
+        "type": "system",
+        "message": "hsadsad đã tham gia phòng",
+        "timestamp": 1761588602901
+      },
+      {
+        "type": "system",
+        "message": "trung đã chọn vai trò 🏛️ Đại diện Nhà nước",
+        "timestamp": 1761588607403
+      },
+      {
+        "type": "system",
+        "message": "tja đã chọn vai trò 👔 CEO Tập đoàn",
+        "timestamp": 1761588608981
+      },
+      {
+        "type": "system",
+        "message": "dfsa đã chọn vai trò 💼 Nhà đầu tư",
+        "timestamp": 1761588610355
+      },
+      {
+        "type": "system",
+        "message": "hsad đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761588611876
+      },
+      {
+        "type": "system",
+        "message": "hsadsad đã chọn vai trò 👥 Đại diện người dân",
+        "timestamp": 1761588612988
+      },
+      {
+        "type": "system",
+        "message": "Chế độ vai trò: Ngẫu nhiên",
+        "timestamp": 1761588627949
+      },
+      {
+        "type": "system",
+        "message": "Chế độ vai trò: Tự do",
+        "timestamp": 1761588632869
+      },
+      {
+        "type": "system",
+        "message": "Game bắt đầu! Vòng 1/3",
+        "timestamp": 1761588635651
+      },
+      {
+        "type": "role",
+        "icon": "🏛️",
+        "message": "trung - Đại diện Nhà nước",
+        "timestamp": 1761588635651
+      },
+      {
+        "type": "role",
+        "icon": "👔",
+        "message": "tja - CEO Tập đoàn",
+        "timestamp": 1761588635651
+      },
+      {
+        "type": "role",
+        "icon": "💼",
+        "message": "dfsa - Nhà đầu tư",
+        "timestamp": 1761588635651
+      },
+      {
+        "type": "role",
+        "icon": "👥",
+        "message": "hsad - Đại diện người dân",
+        "timestamp": 1761588635651
+      },
+      {
+        "type": "role",
+        "icon": "👥",
+        "message": "hsadsad - Đại diện người dân",
+        "timestamp": 1761588635651
+      }
+    ],
+    "status": "playing",
+    "voting": null,
+    "settings": {
+      "roleMode": "free",
+      "maxPlayers": 4
+    },
+    "host": "ipR75RhqirjpJlZgAAAL",
+    "availableRoles": []
+  }
+}
